@@ -4,7 +4,7 @@ This is Web-Based Chat-Application developed using the MERN (MongoDB, Express.js
 
 | Live Demo Video Link For How Real-Time Messaging Working using Socket.io | Application Hosted Link |
 |---|---|
-|https://res.cloudinary.com/arvindkumar/video/upload/v1712558423/Chat-App/Live_Test_Chat-App_y9zvof.mp4|https://chat-application-4krm.onrender.com/|
+
 
 ---
 ![Chat Application](frontend/src/assets/chat-app_2.png?raw=true "Chat-App Web Application")
@@ -38,7 +38,7 @@ This is Web-Based Chat-Application developed using the MERN (MongoDB, Express.js
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/arvindk2025/Chat-Application
+   git clone https://github.com/shad-hc/Chat-Application
    ```
 
 2. Navigate to the project directory:
