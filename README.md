@@ -38,7 +38,7 @@ This is Web-Based Chat-Application developed using the MERN (MongoDB, Express.js
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/shad-hc/Chat-Application
+   git clone https://github.com/shad-hc/Realtime-Chat-application
    ```
 
 2. Navigate to the project directory:
